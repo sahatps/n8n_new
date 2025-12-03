@@ -1,0 +1,43 @@
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Data directories
+postgres/data/
+loki/data/
+n8n-data/
+pgadmin/sessions/
+pgadmin/storage/
+grafana/grafana.db
+
+# Log files
+*.log
+n8nEventLog*.log
+
+# Binary data
+n8n-data/binaryData/
+
+# Cache and temporary files
+pgadmin/azurecredentialcache/
+*.pid
+postmaster.pid
+
+# Node modules
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
